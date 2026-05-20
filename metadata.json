@@ -1,0 +1,8 @@
+{
+  "name": "BuilD. Spatial Pavilion",
+  "description": "An interactive, high-fidelity 3D observational pavilion of the BuilD. Brand. Features circular interactive orbit navigation, a rotating monumental glass & steel representation of the brand logo, and custom-styled neon glass monoliths showcasing various agency divisions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
